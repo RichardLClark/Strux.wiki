@@ -10,9 +10,9 @@ all subtrees of the tree must meet the same condition.
 public class BSTree<T: Comparable>: BNode, NSCopying, ExpressibleByArrayLiteral
 ```
 
-Insertions, deletions, and queries have time complexity O(log(n)). Returning the count (of unique
-values), tree height, min (first), and max (last) values are all O(1). Traversing the tree in order,
-min to max, is O(n).
+Insertions, deletions, and queries have time complexity *O(log(n))*. Returning the count (of unique
+values), tree height, min (first), and max (last) values are all *O(1)*. Traversing the tree in order,
+min to max, is *O(n)*.
 
 BSTree conforms to the Collection protocol, and meets all of Collection's expected performance
 requirements (see above). It also conforms to Equatable, NSCopying, and ExpressibleByArrayLiteral.
